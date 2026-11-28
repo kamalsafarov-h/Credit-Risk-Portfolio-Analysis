@@ -15,7 +15,9 @@ The code is portable and automatically finds the data files without manual path 
    ```bash
    pip install pandas numpy
 
+## Project Structure
 
+```text
 ├── data/                        # CSV datasets (or sample data)
 ├── presentation/                # Presentation file (.pptx / .pdf)
 ├── 01_portfolio_analysis.ipynb  # Main analysis notebook
