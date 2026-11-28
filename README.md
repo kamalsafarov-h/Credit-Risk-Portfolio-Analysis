@@ -16,10 +16,7 @@ The code is portable and automatically finds the data files without manual path 
 2. **Place the CSV files:** Put the `.csv` files in a `data/` folder inside the project directory (or keep them in your `Downloads` folder — the script searches there automatically).
 3. **Install dependencies:**
    ```bash
-   pip install pandas numpy
-
-
-   ├── data/                        # CSV files (or sample data)
+   pip install pandas numpy ├── data/                        # CSV files (or sample data)
 ├── presentation/                # Presentation file (.pptx / .pdf)
 ├── 01_portfolio_analysis.ipynb  # Main analysis notebook
 ├── README.md                    # Project guide
