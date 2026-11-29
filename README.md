@@ -19,7 +19,7 @@ The code is portable and automatically finds the data files without manual path 
 
 ```text
 ├── data/                        # CSV datasets (or sample data)
-├── credit_risk_portfolio_overview.pdf               # Presentation file (.pptx / .pdf)
+├── credit_risk_portfolio_overview.pdf # Presentation file (.pptx / .pdf)
 ├── 01_portfolio_analysis.ipynb  # Main analysis notebook
 ├── README.md                    # Project guide
 └── .gitignore                   # Ignored local/large files
